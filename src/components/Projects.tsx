@@ -22,15 +22,15 @@ const Projects = () => {
       link: 'https://college91.com/'
     },
     {
-      title: 'Econave',
-      description: 'A specialized project designed to assist visually impaired individuals with innovative accessibility solutions, focusing on improving digital experiences.',
+      title: 'Teacher lession planner',
+      description: 'Developed a web application that helps teachers plan lessons and manage their schedules, improving efficiency and organization.',
       role: 'Full Stack Developer',
-      technologies: ['Python', 'Accessibility APIs', 'Voice Integration', 'UI/UX'],
+      technologies: ['Python', 'Accessibility APIs',, 'UI/UX'],
       features: [
-        'Voice-guided navigation system',
-        'Screen reader optimization',
-        'High contrast visual elements',
-        'Keyboard-only navigation support'
+        'Lesson planning and scheduling',
+        'Resource management',
+        'User authentication and authorization',
+        'Responsive design for various devices'
       ],
       status: 'In Development',
       type: 'Accessibility Solution'
@@ -165,7 +165,7 @@ const Projects = () => {
 
             </Button> */}
             <a
-              href="https://github.com/sachinkumarthakur878"
+              href="https://github.com/Ravi40999804"
               target="_blank"
               rel="noopener noreferrer"
             >

@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
-import { Mail, Phone, MapPin, Send, Linkedin, Github } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Linkedin, Github, Instagram } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 
 const Contact = () => {
@@ -50,14 +50,14 @@ const Contact = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'sachinkumarthakur878@gmail.com',
-      href: 'mailto:sachinkumarthakur878@gmail.com'
+      value: 'ravikumarthakur739@gmail.com',
+      href: 'mailto:ravikumarthakur739@gmail.com'
     },
     {
       icon: Phone,
       label: 'Phone',
-      value: '+91 7781816561',
-      href: 'tel:+917781816561'
+      value: '+91 9631702945',
+      href: 'tel:+919631702945'
     },
     {
       icon: MapPin,
@@ -71,14 +71,22 @@ const Contact = () => {
     { 
       icon: Linkedin,
       label: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/sachin-kumar-thakur-a7138a288?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
+      href: 'https://www.linkedin.com/in/ravi-kumar-thakur-b680103a4?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B9xx5PID8SPuRjl4Y2rB19A%3D%3D',
       color: 'hover:text-blue-600'
     },
     {
       
       icon: Github,
       label: 'GitHub',
-      href: 'https://github.com/sachinkumarthakur878',
+      href: 'https://github.com/Ravi40999804',
+      color: 'hover:text-gray-700'
+    },
+
+    {
+      
+      icon: Instagram,
+      label: 'Instagram',
+      href: 'https://www.instagram.com/mr.ravi4910?igsh=MTZyc3BlMGNpZ3dicA==',
       color: 'hover:text-gray-700'
     }
   ];
@@ -216,7 +224,7 @@ const Contact = () => {
               href="mailto:sachinkumarthakur878@gmail.com" 
               className="text-primary hover:underline font-medium"
             >
-              sachinkumarthakur878@gmail.com
+              ravikumarthakur739@gmial.com
             </a>
           </p>
         </div>

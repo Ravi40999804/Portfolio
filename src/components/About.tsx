@@ -10,10 +10,7 @@ const About = () => {
             About Me
           </h2>
           <p className="text-xl text-text-muted max-w-3xl mx-auto">
-            I am Sachin Kumar Thakur, a passionate student and developer, currently pursuing BCA (5th Semester). 
-            With a strong foundation in C, C++, Data Structures, and Python, I am expanding my skills in web development 
-            using the MERN stack. I enjoy solving problems through technology and creating user-friendly applications. 
-            Beyond academics, I find inspiration in music.
+            I am a student and a passionate frontend development learner with a strong interest in technology. I believe in learning by doing and enjoy building things while improving my skills. I am a thinker who likes solving problems with logic and creativity. My goal is to become a skilled and successful professional in the tech field.
           </p>
         </div>
 
@@ -24,14 +21,12 @@ const About = () => {
                 My Journey
               </h3>
               <p className="text-text-muted leading-relaxed">
-                As a dedicated BCA student in my 5th semester, I've been building a strong foundation in computer science 
-                fundamentals while actively exploring modern web development technologies. My passion for problem-solving 
-                and creating meaningful applications drives my continuous learning journey.
+                My journey into technology started with curiosity and interest in how things work. As a school student, I began learning programming and gradually explored frontend development, where I found my real interest.
+
               </p>
               <p className="text-text-muted leading-relaxed">
-                I believe in the power of technology to solve real-world problems and am committed to developing 
-                user-centric solutions. When I'm not coding, I enjoy mentoring friends in programming and UI/UX design, 
-                sharing knowledge that helps others grow in their tech journey.
+                Instead of only studying theory, I focused on learning by doing — building small projects, practicing logic, and improving step by step. This process helped me develop a strong thinking mindset and problem-solving skills.
+                Every day, I aim to learn something new, improve my skills, and move one step closer to becoming a skilled and successful professional in the tech field.
               </p>
             </div>
           </div>
@@ -40,7 +35,7 @@ const About = () => {
             <h3 className="text-2xl font-semibold text-text-primary mb-6">
               Education
             </h3>
-            
+
             <Card className="card-hover shadow-[var(--shadow-card)]">
               <CardContent className="p-6">
                 <div className="flex items-start space-x-4">
@@ -49,16 +44,16 @@ const About = () => {
                   </div>
                   <div className="flex-1">
                     <h4 className="text-xl font-semibold text-text-primary mb-2">
-                      Bachelor of Computer Applications (BCA)
+                      Gandhi smarak high school, bhore
                     </h4>
                     <div className="flex items-center text-text-muted mb-3">
                       <Calendar className="h-4 w-4 mr-2" />
-                      Currently in 5th Semester
+                      Currently in 8th class
                     </div>
                     <div className="flex items-start space-x-2">
                       <BookOpen className="h-4 w-4 text-primary mt-1 flex-shrink-0" />
                       <p className="text-text-muted text-sm">
-                        Focused on programming (C, C++, Python, Data Structures) and web technologies. 
+                        Focused on programming (C, C++, Python, Data Structures) and web technologies.
                         Building a comprehensive understanding of software development principles and modern tech stack.
                       </p>
                     </div>
@@ -69,11 +64,11 @@ const About = () => {
 
             <div className="grid grid-cols-2 gap-4">
               <div className="text-center p-4 bg-accent-light rounded-lg">
-                <div className="text-2xl font-bold gradient-text">5th</div>
-                <div className="text-sm text-text-muted">Current Semester</div>
+                <div className="text-2xl font-bold gradient-text">8th</div>
+                <div className="text-sm text-text-muted">Current Class</div>
               </div>
               <div className="text-center p-4 bg-accent-light rounded-lg">
-                <div className="text-2xl font-bold gradient-text">4+</div>
+                <div className="text-2xl font-bold gradient-text">2+</div>
                 <div className="text-sm text-text-muted">Languages Learned</div>
               </div>
             </div>

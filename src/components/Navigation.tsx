@@ -41,7 +41,7 @@ const Navigation = () => {
       <div className="container-custom section-padding py-4">
         <div className="flex items-center justify-between">
           <div className="text-2xl font-bold gradient-text">
-            Sachin Kumar Thakur
+            Ravi Kumar Thakur
           </div>
           
           <div className="hidden md:flex items-center space-x-1">

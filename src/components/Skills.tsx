@@ -5,10 +5,10 @@ import { Code, Database, Globe, FileText, Users, Lightbulb } from 'lucide-react'
 const Skills = () => {
   const technicalSkills = [
     { name: 'C Programming', level: 85, icon: Code },
-    { name: 'C++', level: 80, icon: Code },
-    { name: 'Python', level: 75, icon: Code },
-    { name: 'Data Structures', level: 70, icon: Database },
-    { name: 'MERN Stack', level: 50, icon: Globe },
+  
+    { name: 'Python', level: 45, icon: Code },
+    
+    { name: 'MERN Stack', level: 30, icon: Globe },
     { name: 'MS Office', level: 90, icon: FileText },
   ];
 
@@ -74,8 +74,8 @@ const Skills = () => {
             <div className="bg-accent-light p-6 rounded-lg">
               <h4 className="font-semibold text-text-primary mb-2">Currently Learning</h4>
               <p className="text-text-muted">
-                Actively expanding my skills in the MERN stack (MongoDB, Express.js, React, Node.js) 
-                to become a full-stack web developer.
+                Actively expanding my skills in the MERN stack (MongoDB, Express.python, React, css) 
+                to become a Frontend web developer.
               </p>
             </div>
           </div>

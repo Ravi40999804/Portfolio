@@ -1,7 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Download, Code2, Coffee, Sparkles } from 'lucide-react';
-import profileImage from '@/assets/sachin-profile-new.avif';
-import cvFile from '@/assets/sachin resume nov 2025.pdf';
+import profileImage from '@/assets/ravi.png';
+import cvFile from '@/assets/Ravi.pdf';
 
 
 const Hero = () => {
@@ -13,8 +13,8 @@ const Hero = () => {
   };
 
   const achievements = [
-    { icon: Code2, label: '5+', desc: 'Semesters', delay: 'delay-100' },
-    { icon: Coffee, label: '10+', desc: 'Projects', delay: 'delay-200' },
+    { icon: Code2, label: '8th', desc: 'Class', delay: 'delay-100' },
+    { icon: Coffee, label: '5+', desc: 'Projects', delay: 'delay-200' },
     { icon: Sparkles, label: '3+', desc: 'Technologies', delay: 'delay-300' }
   ];
 
@@ -52,10 +52,10 @@ const Hero = () => {
               <h1 className="text-5xl md:text-7xl font-bold leading-tight">
                 Hey There,
                 <br />
-                <span className="text-gradient-modern">I'm Sachin</span>
+                <span className="text-gradient-modern text-2xl">I'm ravi kumar thakur, (Frontend Developer)</span>
               </h1>
               <p className="text-xl text-text-muted max-w-lg leading-relaxed">
-                BCA Student & Passionate Developer | Building tomorrow's solutions with today's technology
+                Student & Passionate Developer | Building tomorrow's solutions with today's technology
               </p>
             </div>
 
@@ -91,7 +91,7 @@ const Hero = () => {
               </Button> */}
               <a
                 href={cvFile}
-                download="sachin resume nov 2025.pdf"
+                download="ravi-kumar-thakur-cv.pdf"
               >
                 <Button
                   size="lg"
@@ -137,7 +137,7 @@ const Hero = () => {
               <div className="relative">
                 <img
                   src={profileImage}
-                  alt="Sachin Kumar Thakur"
+                  alt="Ravi Kumar Thakur"
                   className="relative w-80 h-80 rounded-full object-cover border-4 border-white group-hover:scale-105 transition-transform duration-500"
                   style={{ boxShadow: 'var(--shadow-floating)' }}
                 />

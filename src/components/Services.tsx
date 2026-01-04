@@ -4,18 +4,18 @@ import { GraduationCap, Palette, ArrowRight } from 'lucide-react';
 
 const Services = () => {
   const services = [
-    {
-      title: 'Programming Tutoring',
-      description: 'Comprehensive tutoring in C, C++, and Python programming languages. From basic syntax to advanced concepts like data structures and algorithms.',
-      icon: GraduationCap,
-      features: [
-        'One-on-one tutoring sessions',
-        'Practical coding exercises',
-        'Exam preparation assistance',
-        'Project guidance and mentoring'
-      ],
-      highlight: 'Perfect for beginners and intermediate learners'
-    },
+    // {
+    //   title: 'Programming Tutoring',
+    //   description: 'Comprehensive tutoring in C, C++, and Python programming languages. From basic syntax to advanced concepts like data structures and algorithms.',
+    //   icon: GraduationCap,
+    //   features: [
+    //     'One-on-one tutoring sessions',
+    //     'Practical coding exercises',
+    //     'Exam preparation assistance',
+    //     'Project guidance and mentoring'
+    //   ],
+    //   highlight: 'Perfect for beginners and intermediate learners'
+    // },
     {
       title: 'UI/UX Basics Guidance',
       description: 'Introduction to user interface and user experience design principles. Learn the fundamentals of creating user-friendly and visually appealing applications.',
@@ -49,7 +49,7 @@ const Services = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+        <div className="w-1/2 gap-8 max-w-6xl mx-auto  flex items-center justify-center">
           {services.map((service, index) => {
             const IconComponent = service.icon;
             return (
@@ -102,10 +102,10 @@ const Services = () => {
         <div className="mt-12 text-center">
           <div className="bg-white p-8 rounded-2xl shadow-[var(--shadow-card)] max-w-2xl mx-auto">
             <h3 className="text-xl font-semibold text-text-primary mb-4">
-              Why Choose My Tutoring?
+              Why Choose My Guidence?
             </h3>
             <p className="text-text-muted mb-4">
-              As a current BCA student, I understand the challenges of learning programming and design. 
+              As a current school student, I understand the challenges of learning UI/UX design. 
               My approach combines academic knowledge with practical experience, making complex concepts 
               easy to understand and apply.
             </p>
